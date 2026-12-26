@@ -1,0 +1,41 @@
+sku_id,sku,category,price_cents,cost_cents,lead_days,moq
+1,Storage bins,Home essentials,4099,2039,10,6
+2,Dish towels,Home essentials,3899,1872,9,24
+3,Cleaning brush,Home essentials,1999,987,9,6
+4,Laundry basket,Home essentials,799,403,6,12
+5,Bath mat,Home essentials,1199,679,3,24
+6,Shelf organizer,Home essentials,3799,1877,6,6
+7,Soap dispenser,Home essentials,699,439,9,12
+8,Hangers,Home essentials,2799,1649,3,24
+9,Mixing bowl,Kitchen,1299,772,6,6
+10,Water bottle,Kitchen,2099,1275,4,6
+11,Travel mug,Kitchen,4099,2802,4,24
+12,Cutting board,Kitchen,3499,2242,10,24
+13,Food container,Kitchen,1699,1109,8,24
+14,Measuring cup,Kitchen,3399,2011,10,12
+15,Utensil set,Kitchen,4999,2476,9,24
+16,Tea infuser,Kitchen,4299,2089,8,24
+17,Notebook,Office,5899,3135,6,24
+18,Pen pack,Office,3899,2363,5,12
+19,Desk tray,Office,2699,1462,4,24
+20,Folder set,Office,1499,929,7,24
+21,Stapler,Office,2299,1376,5,6
+22,Highlighters,Office,2799,1876,5,24
+23,File organizer,Office,2999,1959,6,12
+24,Planner,Office,4299,2086,9,24
+25,Tape measure,Hardware,799,418,6,6
+26,Work gloves,Hardware,1499,918,5,12
+27,Screwdriver set,Hardware,3799,1833,9,6
+28,Cable ties,Hardware,1499,1018,6,24
+29,Utility hooks,Hardware,2599,1389,5,24
+30,Fastener kit,Hardware,4599,2516,8,6
+31,Flashlight,Hardware,3099,2104,6,24
+32,Tool pouch,Hardware,5399,3103,5,6
+33,Garden gloves,Seasonal,3799,1946,9,12
+34,Insulated tumbler,Seasonal,5699,3579,6,6
+35,Picnic mat,Seasonal,5399,2992,8,12
+36,Outdoor lantern,Seasonal,3899,2261,7,6
+37,Plant pot,Seasonal,1499,816,10,24
+38,Gift wrap,Seasonal,3299,2013,9,12
+39,Reusable bag,Seasonal,2699,1362,6,24
+40,Decorative lights,Seasonal,1499,801,4,12

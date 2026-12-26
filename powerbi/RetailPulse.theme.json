@@ -1,0 +1,13 @@
+{
+  "name": "RetailPulse",
+  "dataColors": [
+    "#167D8D",
+    "#F59E0B",
+    "#244566",
+    "#C24B51",
+    "#7C9D95"
+  ],
+  "background": "#F4F7FA",
+  "foreground": "#172F45",
+  "tableAccent": "#167D8D"
+}

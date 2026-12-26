@@ -1,0 +1,201 @@
+date_key,store_id,sku_id,store,region,sku,category,lead_days,moq,closing_units,on_order_units,avg_daily_demand,safety_stock,reorder_point,inventory_position,target_units,recommended_order,action
+20251231,1,1,Pittsburgh,West,Storage bins,Home essentials,10,6,14,42,3.2857,6,39,56,85,0,HOLD
+20251231,1,2,Pittsburgh,West,Dish towels,Home essentials,9,24,37,0,5.7857,10,63,37,144,120,REORDER
+20251231,1,3,Pittsburgh,West,Cleaning brush,Home essentials,9,6,65,0,6.7857,8,70,65,165,102,REORDER
+20251231,1,4,Pittsburgh,West,Laundry basket,Home essentials,6,12,0,48,3.8929,5,29,48,83,0,HOLD
+20251231,1,5,Pittsburgh,West,Bath mat,Home essentials,3,24,33,0,7.7857,6,30,33,139,0,HOLD
+20251231,1,6,Pittsburgh,West,Shelf organizer,Home essentials,6,6,0,78,7.1071,10,53,78,153,0,HOLD
+20251231,1,7,Pittsburgh,West,Soap dispenser,Home essentials,9,12,21,60,4.3214,9,48,81,109,0,HOLD
+20251231,1,8,Pittsburgh,West,Hangers,Home essentials,3,24,65,0,7.3571,6,29,65,132,0,HOLD
+20251231,1,9,Pittsburgh,West,Mixing bowl,Kitchen,6,6,32,0,7.75,10,57,32,165,138,REORDER
+20251231,1,10,Pittsburgh,West,Water bottle,Kitchen,4,6,72,0,8.0714,10,43,72,156,0,HOLD
+20251231,1,11,Pittsburgh,West,Travel mug,Kitchen,4,24,49,0,5.1429,8,29,49,101,0,HOLD
+20251231,1,12,Pittsburgh,West,Cutting board,Kitchen,10,24,0,96,9,11,101,96,227,144,REORDER
+20251231,1,13,Pittsburgh,West,Food container,Kitchen,8,24,34,0,6.7143,10,64,34,158,144,REORDER
+20251231,1,14,Pittsburgh,West,Measuring cup,Kitchen,10,12,11,24,2,6,26,35,54,0,HOLD
+20251231,1,15,Pittsburgh,West,Utensil set,Kitchen,9,24,23,0,2.1071,5,24,23,54,48,REORDER
+20251231,1,16,Pittsburgh,West,Tea infuser,Kitchen,8,24,34,0,5.0714,10,51,34,122,96,REORDER
+20251231,1,17,Pittsburgh,West,Notebook,Office,6,24,41,0,2.5,5,20,41,55,0,HOLD
+20251231,1,18,Pittsburgh,West,Pen pack,Office,5,12,3,96,8.2143,9,51,99,166,0,HOLD
+20251231,1,19,Pittsburgh,West,Desk tray,Office,4,24,62,0,9.5714,9,48,62,182,0,HOLD
+20251231,1,20,Pittsburgh,West,Folder set,Office,7,24,14,0,1.7143,5,17,14,41,48,REORDER
+20251231,1,21,Pittsburgh,West,Stapler,Office,5,6,24,0,4.3214,6,28,24,89,66,REORDER
+20251231,1,22,Pittsburgh,West,Highlighters,Office,5,24,29,0,5.5714,7,35,29,113,96,REORDER
+20251231,1,23,Pittsburgh,West,File organizer,Office,6,12,30,0,4.9286,7,37,30,106,84,REORDER
+20251231,1,24,Pittsburgh,West,Planner,Office,9,24,0,120,9.7857,14,103,120,240,0,HOLD
+20251231,1,25,Pittsburgh,West,Tape measure,Hardware,6,6,0,96,8.25,10,60,96,175,0,HOLD
+20251231,1,26,Pittsburgh,West,Work gloves,Hardware,5,12,15,108,9.5,10,58,123,191,0,HOLD
+20251231,1,27,Pittsburgh,West,Screwdriver set,Hardware,9,6,37,0,6.1071,13,68,37,154,120,REORDER
+20251231,1,28,Pittsburgh,West,Cable ties,Hardware,6,24,40,0,8.2143,14,64,40,179,144,REORDER
+20251231,1,29,Pittsburgh,West,Utility hooks,Hardware,5,24,87,0,7.5714,10,48,87,154,0,HOLD
+20251231,1,30,Pittsburgh,West,Fastener kit,Hardware,8,6,74,0,6.9643,14,70,74,168,0,HOLD
+20251231,1,31,Pittsburgh,West,Flashlight,Hardware,6,24,23,120,9.4286,9,66,143,198,0,HOLD
+20251231,1,32,Pittsburgh,West,Tool pouch,Hardware,5,6,24,0,3,5,20,24,62,0,HOLD
+20251231,1,33,Pittsburgh,West,Garden gloves,Seasonal,9,12,21,0,3,5,32,21,74,60,REORDER
+20251231,1,34,Pittsburgh,West,Insulated tumbler,Seasonal,6,6,28,0,2.6429,5,21,28,58,0,HOLD
+20251231,1,35,Pittsburgh,West,Picnic mat,Seasonal,8,12,37,0,7.8571,13,76,37,186,156,REORDER
+20251231,1,36,Pittsburgh,West,Outdoor lantern,Seasonal,7,6,56,0,7.4286,11,63,56,167,114,REORDER
+20251231,1,37,Pittsburgh,West,Plant pot,Seasonal,10,24,613,0,8.9286,15,105,613,230,0,REVIEW OVERSTOCK
+20251231,1,38,Pittsburgh,West,Gift wrap,Seasonal,9,12,97,0,9.6786,14,102,97,237,144,REORDER
+20251231,1,39,Pittsburgh,West,Reusable bag,Seasonal,6,24,27,0,3.5357,4,26,27,75,0,HOLD
+20251231,1,40,Pittsburgh,West,Decorative lights,Seasonal,4,12,7,84,7.1429,9,38,91,138,0,HOLD
+20251231,2,1,Cleveland,West,Storage bins,Home essentials,10,6,13,84,6.4286,13,78,97,168,0,HOLD
+20251231,2,2,Cleveland,West,Dish towels,Home essentials,9,24,69,0,6.5357,11,70,69,162,96,REORDER
+20251231,2,3,Cleveland,West,Cleaning brush,Home essentials,9,6,59,0,6.7143,9,70,59,164,108,REORDER
+20251231,2,4,Cleveland,West,Laundry basket,Home essentials,6,12,17,96,9,15,69,113,195,0,HOLD
+20251231,2,5,Cleveland,West,Bath mat,Home essentials,3,24,41,0,3.1429,4,14,41,58,0,HOLD
+20251231,2,6,Cleveland,West,Shelf organizer,Home essentials,6,6,0,48,3.8571,7,31,48,85,0,HOLD
+20251231,2,7,Cleveland,West,Soap dispenser,Home essentials,9,12,130,0,12.8214,15,131,130,310,180,REORDER
+20251231,2,8,Cleveland,West,Hangers,Home essentials,3,24,43,0,2.4643,3,11,43,45,0,HOLD
+20251231,2,9,Cleveland,West,Mixing bowl,Kitchen,6,6,0,84,7.7143,11,58,84,166,0,HOLD
+20251231,2,10,Cleveland,West,Water bottle,Kitchen,4,6,14,60,5.8571,8,32,74,114,0,HOLD
+20251231,2,11,Cleveland,West,Travel mug,Kitchen,4,24,0,72,6.1429,7,32,72,118,0,HOLD
+20251231,2,12,Cleveland,West,Cutting board,Kitchen,10,24,41,0,2.7857,5,33,41,72,0,HOLD
+20251231,2,13,Cleveland,West,Food container,Kitchen,8,24,5,96,7.2143,14,72,101,173,0,HOLD
+20251231,2,14,Cleveland,West,Measuring cup,Kitchen,10,12,21,0,2.1071,6,28,21,57,36,REORDER
+20251231,2,15,Cleveland,West,Utensil set,Kitchen,9,24,83,0,10.8214,19,117,83,268,192,REORDER
+20251231,2,16,Cleveland,West,Tea infuser,Kitchen,8,24,0,24,2.0714,6,23,24,52,0,HOLD
+20251231,2,17,Cleveland,West,Notebook,Office,6,24,40,120,11.25,17,85,160,242,0,HOLD
+20251231,2,18,Cleveland,West,Pen pack,Office,5,12,84,0,10.9643,12,67,84,221,0,HOLD
+20251231,2,19,Cleveland,West,Desk tray,Office,4,24,40,0,4.9643,4,24,40,94,0,HOLD
+20251231,2,20,Cleveland,West,Folder set,Office,7,24,81,0,9.3214,12,78,81,208,0,HOLD
+20251231,2,21,Cleveland,West,Stapler,Office,5,6,33,0,4.5,5,28,33,91,0,HOLD
+20251231,2,22,Cleveland,West,Highlighters,Office,5,24,83,0,8.8214,9,54,83,177,0,HOLD
+20251231,2,23,Cleveland,West,File organizer,Office,6,12,41,0,9.3929,10,67,41,198,168,REORDER
+20251231,2,24,Cleveland,West,Planner,Office,9,24,0,96,6.7143,13,74,96,168,0,HOLD
+20251231,2,25,Cleveland,West,Tape measure,Hardware,6,6,84,0,10.1429,15,76,84,218,0,HOLD
+20251231,2,26,Cleveland,West,Work gloves,Hardware,5,12,17,72,5.4643,7,35,89,111,0,HOLD
+20251231,2,27,Cleveland,West,Screwdriver set,Hardware,9,6,65,0,8.7857,17,97,65,220,156,REORDER
+20251231,2,28,Cleveland,West,Cable ties,Hardware,6,24,138,0,13.2143,16,96,138,281,0,HOLD
+20251231,2,29,Cleveland,West,Utility hooks,Hardware,5,24,43,0,3.7857,4,23,43,76,0,HOLD
+20251231,2,30,Cleveland,West,Fastener kit,Hardware,8,6,51,0,10.7143,12,98,51,248,198,REORDER
+20251231,2,31,Cleveland,West,Flashlight,Hardware,6,24,0,48,4.0357,7,32,48,88,0,HOLD
+20251231,2,32,Cleveland,West,Tool pouch,Hardware,5,6,61,0,8.6071,9,53,61,173,0,HOLD
+20251231,2,33,Cleveland,West,Garden gloves,Seasonal,9,12,88,0,9.0357,14,96,88,222,144,REORDER
+20251231,2,34,Cleveland,West,Insulated tumbler,Seasonal,6,6,26,0,2.5,5,20,26,55,0,HOLD
+20251231,2,35,Cleveland,West,Picnic mat,Seasonal,8,12,0,96,8.2143,12,78,96,193,0,HOLD
+20251231,2,36,Cleveland,West,Outdoor lantern,Seasonal,7,6,20,60,5.4286,8,46,80,122,0,HOLD
+20251231,2,37,Cleveland,West,Plant pot,Seasonal,10,24,690,144,11.7857,21,139,834,304,0,REVIEW OVERSTOCK
+20251231,2,38,Cleveland,West,Gift wrap,Seasonal,9,12,66,0,8.8214,15,95,66,218,156,REORDER
+20251231,2,39,Cleveland,West,Reusable bag,Seasonal,6,24,4,72,4.6786,7,36,76,101,0,HOLD
+20251231,2,40,Cleveland,West,Decorative lights,Seasonal,4,12,69,0,7.3571,6,36,69,139,0,HOLD
+20251231,3,1,Columbus,West,Storage bins,Home essentials,10,6,96,0,15.4286,28,183,96,399,306,REORDER
+20251231,3,2,Columbus,West,Dish towels,Home essentials,9,24,24,0,2.8929,5,32,24,72,48,REORDER
+20251231,3,3,Columbus,West,Cleaning brush,Home essentials,9,6,17,0,2.8929,5,32,17,72,60,REORDER
+20251231,3,4,Columbus,West,Laundry basket,Home essentials,6,12,0,84,6.6429,10,50,84,143,0,HOLD
+20251231,3,5,Columbus,West,Bath mat,Home essentials,3,24,41,0,13.6429,12,53,41,244,216,REORDER
+20251231,3,6,Columbus,West,Shelf organizer,Home essentials,6,6,5,66,6.6786,8,49,71,142,0,HOLD
+20251231,3,7,Columbus,West,Soap dispenser,Home essentials,9,12,27,84,7.3929,10,77,111,181,0,HOLD
+20251231,3,8,Columbus,West,Hangers,Home essentials,3,24,105,0,13.9643,13,55,105,251,0,HOLD
+20251231,3,9,Columbus,West,Mixing bowl,Kitchen,6,6,130,0,14.0357,18,103,130,299,0,HOLD
+20251231,3,10,Columbus,West,Water bottle,Kitchen,4,6,47,0,7.0357,9,38,47,136,0,HOLD
+20251231,3,11,Columbus,West,Travel mug,Kitchen,4,24,77,0,12.3929,12,62,77,236,0,HOLD
+20251231,3,12,Columbus,West,Cutting board,Kitchen,10,24,91,0,6.4286,10,75,91,165,0,HOLD
+20251231,3,13,Columbus,West,Food container,Kitchen,8,24,65,0,11.3571,18,109,65,268,216,REORDER
+20251231,3,14,Columbus,West,Measuring cup,Kitchen,10,12,0,96,7.1786,13,85,96,186,0,HOLD
+20251231,3,15,Columbus,West,Utensil set,Kitchen,9,24,48,120,9.3571,15,100,168,231,0,HOLD
+20251231,3,16,Columbus,West,Tea infuser,Kitchen,8,24,5,168,14.1786,24,138,173,336,0,HOLD
+20251231,3,17,Columbus,West,Notebook,Office,6,24,72,0,11.3571,16,85,72,244,192,REORDER
+20251231,3,18,Columbus,West,Pen pack,Office,5,12,29,0,4.7143,7,31,29,97,72,REORDER
+20251231,3,19,Columbus,West,Desk tray,Office,4,24,90,0,7.5357,7,38,90,143,0,HOLD
+20251231,3,20,Columbus,West,Folder set,Office,7,24,32,0,4.2857,5,35,32,95,72,REORDER
+20251231,3,21,Columbus,West,Stapler,Office,5,6,0,84,7.6071,10,49,84,155,0,HOLD
+20251231,3,22,Columbus,West,Highlighters,Office,5,24,0,120,11.2857,13,70,120,228,0,HOLD
+20251231,3,23,Columbus,West,File organizer,Office,6,12,50,0,4.1429,6,31,50,89,0,HOLD
+20251231,3,24,Columbus,West,Planner,Office,9,24,157,0,15.4286,21,160,157,376,240,REORDER
+20251231,3,25,Columbus,West,Tape measure,Hardware,6,6,100,0,10.1429,10,71,100,213,0,HOLD
+20251231,3,26,Columbus,West,Work gloves,Hardware,5,12,11,132,12.5357,12,75,143,251,0,HOLD
+20251231,3,27,Columbus,West,Screwdriver set,Hardware,9,6,63,174,14.8571,22,156,237,364,0,HOLD
+20251231,3,28,Columbus,West,Cable ties,Hardware,6,24,0,48,3.3571,6,27,48,74,0,HOLD
+20251231,3,29,Columbus,West,Utility hooks,Hardware,5,24,45,0,14.7143,14,88,45,294,264,REORDER
+20251231,3,30,Columbus,West,Fastener kit,Hardware,8,6,38,108,10.1429,18,100,146,242,0,HOLD
+20251231,3,31,Columbus,West,Flashlight,Hardware,6,24,43,0,10.2143,12,74,43,217,192,REORDER
+20251231,3,32,Columbus,West,Tool pouch,Hardware,5,6,73,0,8.8214,11,56,73,179,0,HOLD
+20251231,3,33,Columbus,West,Garden gloves,Seasonal,9,12,40,156,14.4643,14,145,196,347,0,HOLD
+20251231,3,34,Columbus,West,Insulated tumbler,Seasonal,6,6,0,126,12.75,13,90,126,268,0,HOLD
+20251231,3,35,Columbus,West,Picnic mat,Seasonal,8,12,60,0,6.3214,12,63,60,152,96,REORDER
+20251231,3,36,Columbus,West,Outdoor lantern,Seasonal,7,6,39,0,8.4643,11,71,39,189,150,REORDER
+20251231,3,37,Columbus,West,Plant pot,Seasonal,10,24,859,168,13.5,26,161,1027,350,0,REVIEW OVERSTOCK
+20251231,3,38,Columbus,West,Gift wrap,Seasonal,9,12,78,168,15.1429,21,158,246,370,0,HOLD
+20251231,3,39,Columbus,West,Reusable bag,Seasonal,6,24,90,0,11.5,16,85,90,246,0,HOLD
+20251231,3,40,Columbus,West,Decorative lights,Seasonal,4,12,13,0,3.2143,4,17,13,62,60,REORDER
+20251231,4,1,Buffalo,East,Storage bins,Home essentials,10,6,53,0,7.2143,12,85,53,186,138,REORDER
+20251231,4,2,Buffalo,East,Dish towels,Home essentials,9,24,35,216,19.3214,26,200,251,471,0,HOLD
+20251231,4,3,Buffalo,East,Cleaning brush,Home essentials,9,6,18,54,4.8214,6,50,72,117,0,HOLD
+20251231,4,4,Buffalo,East,Laundry basket,Home essentials,6,12,92,0,10.3214,13,75,92,220,0,HOLD
+20251231,4,5,Buffalo,East,Bath mat,Home essentials,3,24,60,0,9.1786,8,36,60,165,0,HOLD
+20251231,4,6,Buffalo,East,Shelf organizer,Home essentials,6,6,43,0,4.1071,6,31,43,89,0,HOLD
+20251231,4,7,Buffalo,East,Soap dispenser,Home essentials,9,12,7,48,3.9286,6,42,55,97,0,HOLD
+20251231,4,8,Buffalo,East,Hangers,Home essentials,3,24,111,0,12.8214,10,49,111,228,0,HOLD
+20251231,4,9,Buffalo,East,Mixing bowl,Kitchen,6,6,119,0,12.1786,16,90,119,260,0,HOLD
+20251231,4,10,Buffalo,East,Water bottle,Kitchen,4,6,55,0,6.1786,7,32,55,119,0,HOLD
+20251231,4,11,Buffalo,East,Travel mug,Kitchen,4,24,5,72,7.2143,8,37,77,138,0,HOLD
+20251231,4,12,Buffalo,East,Cutting board,Kitchen,10,24,0,72,5.1786,9,61,72,134,0,HOLD
+20251231,4,13,Buffalo,East,Food container,Kitchen,8,24,43,0,4.4286,6,42,43,104,0,HOLD
+20251231,4,14,Buffalo,East,Measuring cup,Kitchen,10,12,41,0,5.0357,9,60,41,130,96,REORDER
+20251231,4,15,Buffalo,East,Utensil set,Kitchen,9,24,45,192,19.3214,20,194,237,465,0,HOLD
+20251231,4,16,Buffalo,East,Tea infuser,Kitchen,8,24,59,0,11.6786,17,111,59,274,216,REORDER
+20251231,4,17,Buffalo,East,Notebook,Office,6,24,38,0,9.2143,12,68,38,197,168,REORDER
+20251231,4,18,Buffalo,East,Pen pack,Office,5,12,59,0,10.5,15,68,59,215,156,REORDER
+20251231,4,19,Buffalo,East,Desk tray,Office,4,24,39,0,12.1429,12,61,39,231,192,REORDER
+20251231,4,20,Buffalo,East,Folder set,Office,7,24,66,0,5.75,11,52,66,132,0,HOLD
+20251231,4,21,Buffalo,East,Stapler,Office,5,6,57,0,19.0714,22,118,57,385,330,REORDER
+20251231,4,22,Buffalo,East,Highlighters,Office,5,24,31,0,4.25,5,27,31,86,0,HOLD
+20251231,4,23,Buffalo,East,File organizer,Office,6,12,31,0,7.6071,10,56,31,163,132,REORDER
+20251231,4,24,Buffalo,East,Planner,Office,9,24,40,192,17.6786,29,189,232,436,0,HOLD
+20251231,4,25,Buffalo,East,Tape measure,Hardware,6,6,0,120,11.4643,13,82,120,243,0,HOLD
+20251231,4,26,Buffalo,East,Work gloves,Hardware,5,12,0,60,6.1429,8,39,60,125,0,HOLD
+20251231,4,27,Buffalo,East,Screwdriver set,Hardware,9,6,67,174,15.4643,23,163,241,379,0,HOLD
+20251231,4,28,Buffalo,East,Cable ties,Hardware,6,24,0,192,17.7143,23,130,192,378,0,HOLD
+20251231,4,29,Buffalo,East,Utility hooks,Hardware,5,24,48,0,5.25,5,32,48,105,0,HOLD
+20251231,4,30,Buffalo,East,Fastener kit,Hardware,8,6,132,0,13.5,22,130,132,319,0,HOLD
+20251231,4,31,Buffalo,East,Flashlight,Hardware,6,24,0,48,3.3929,6,27,48,74,0,HOLD
+20251231,4,32,Buffalo,East,Tool pouch,Hardware,5,6,60,0,8.4286,11,54,60,172,0,HOLD
+20251231,4,33,Buffalo,East,Garden gloves,Seasonal,9,12,64,144,11.25,20,122,208,279,0,HOLD
+20251231,4,34,Buffalo,East,Insulated tumbler,Seasonal,6,6,32,0,8.9286,12,66,32,191,162,REORDER
+20251231,4,35,Buffalo,East,Picnic mat,Seasonal,8,12,76,0,13.4643,20,128,76,317,252,REORDER
+20251231,4,36,Buffalo,East,Outdoor lantern,Seasonal,7,6,127,0,15.8214,24,135,127,357,234,REORDER
+20251231,4,37,Buffalo,East,Plant pot,Seasonal,10,24,870,192,15,24,174,1062,384,0,REVIEW OVERSTOCK
+20251231,4,38,Buffalo,East,Gift wrap,Seasonal,9,12,82,0,8.5714,16,94,82,214,132,REORDER
+20251231,4,39,Buffalo,East,Reusable bag,Seasonal,6,24,147,0,14.8571,19,109,147,317,0,HOLD
+20251231,4,40,Buffalo,East,Decorative lights,Seasonal,4,12,8,108,11.1429,10,55,116,211,0,HOLD
+20251231,5,1,Harrisburg,East,Storage bins,Home essentials,10,6,0,66,6.0357,10,71,66,155,90,REORDER
+20251231,5,2,Harrisburg,East,Dish towels,Home essentials,9,24,0,216,19.9643,35,215,216,495,0,HOLD
+20251231,5,3,Harrisburg,East,Cleaning brush,Home essentials,9,6,182,0,21.2143,33,224,182,521,342,REORDER
+20251231,5,4,Harrisburg,East,Laundry basket,Home essentials,6,12,103,0,12.7143,16,93,103,271,0,HOLD
+20251231,5,5,Harrisburg,East,Bath mat,Home essentials,3,24,22,120,13,11,50,142,232,0,HOLD
+20251231,5,6,Harrisburg,East,Shelf organizer,Home essentials,6,6,3,108,10.3571,13,76,111,221,0,HOLD
+20251231,5,7,Harrisburg,East,Soap dispenser,Home essentials,9,12,34,0,3.2857,6,36,34,82,48,REORDER
+20251231,5,8,Harrisburg,East,Hangers,Home essentials,3,24,15,0,4.6786,5,20,15,85,72,REORDER
+20251231,5,9,Harrisburg,East,Mixing bowl,Kitchen,6,6,109,0,15.0357,16,107,109,317,0,HOLD
+20251231,5,10,Harrisburg,East,Water bottle,Kitchen,4,6,73,0,12.8929,16,68,73,249,0,HOLD
+20251231,5,11,Harrisburg,East,Travel mug,Kitchen,4,24,36,192,17.7143,22,93,228,341,0,HOLD
+20251231,5,12,Harrisburg,East,Cutting board,Kitchen,10,24,35,120,10.7857,13,121,155,272,0,HOLD
+20251231,5,13,Harrisburg,East,Food container,Kitchen,8,24,184,0,20.3571,26,189,184,474,312,REORDER
+20251231,5,14,Harrisburg,East,Measuring cup,Kitchen,10,12,79,0,9.4643,18,113,79,246,168,REORDER
+20251231,5,15,Harrisburg,East,Utensil set,Kitchen,9,24,25,0,3.75,6,40,25,93,72,REORDER
+20251231,5,16,Harrisburg,East,Tea infuser,Kitchen,8,24,6,48,3.0714,5,30,54,73,0,HOLD
+20251231,5,17,Harrisburg,East,Notebook,Office,6,24,0,120,10.6429,8,72,120,221,0,HOLD
+20251231,5,18,Harrisburg,East,Pen pack,Office,5,12,0,120,10.9643,10,65,120,219,0,HOLD
+20251231,5,19,Harrisburg,East,Desk tray,Office,4,24,14,72,6.0357,7,32,86,116,0,HOLD
+20251231,5,20,Harrisburg,East,Folder set,Office,7,24,67,0,5.1071,6,42,67,114,0,HOLD
+20251231,5,21,Harrisburg,East,Stapler,Office,5,6,66,0,15.9286,17,97,66,320,258,REORDER
+20251231,5,22,Harrisburg,East,Highlighters,Office,5,24,115,0,13.6429,13,82,115,273,0,HOLD
+20251231,5,23,Harrisburg,East,File organizer,Office,6,12,142,0,19.5357,20,138,142,411,0,HOLD
+20251231,5,24,Harrisburg,East,Planner,Office,9,24,54,192,18.5714,27,195,246,455,0,HOLD
+20251231,5,25,Harrisburg,East,Tape measure,Hardware,6,6,37,168,14.7857,17,106,205,313,0,HOLD
+20251231,5,26,Harrisburg,East,Work gloves,Hardware,5,12,73,0,8.5,11,54,73,173,0,HOLD
+20251231,5,27,Harrisburg,East,Screwdriver set,Hardware,9,6,162,0,19.7143,28,206,162,482,324,REORDER
+20251231,5,28,Harrisburg,East,Cable ties,Hardware,6,24,46,0,7.2143,9,53,46,154,120,REORDER
+20251231,5,29,Harrisburg,East,Utility hooks,Hardware,5,24,54,0,15.25,18,95,54,308,264,REORDER
+20251231,5,30,Harrisburg,East,Fastener kit,Hardware,8,6,111,0,14.6786,26,144,111,349,240,REORDER
+20251231,5,31,Harrisburg,East,Flashlight,Hardware,6,24,1,48,3.4643,5,26,49,75,0,HOLD
+20251231,5,32,Harrisburg,East,Tool pouch,Hardware,5,6,73,0,11.8571,14,74,73,240,168,REORDER
+20251231,5,33,Harrisburg,East,Garden gloves,Seasonal,9,12,35,0,4.1429,8,46,35,104,72,REORDER
+20251231,5,34,Harrisburg,East,Insulated tumbler,Seasonal,6,6,0,174,16.1429,23,120,174,346,0,HOLD
+20251231,5,35,Harrisburg,East,Picnic mat,Seasonal,8,12,79,0,7.6429,8,70,79,177,0,HOLD
+20251231,5,36,Harrisburg,East,Outdoor lantern,Seasonal,7,6,0,36,3.0714,5,27,36,70,0,HOLD
+20251231,5,37,Harrisburg,East,Plant pot,Seasonal,10,24,1016,192,14.7143,23,171,1208,377,0,REVIEW OVERSTOCK
+20251231,5,38,Harrisburg,East,Gift wrap,Seasonal,9,12,64,180,16.8571,26,178,244,414,0,HOLD
+20251231,5,39,Harrisburg,East,Reusable bag,Seasonal,6,24,37,0,9.3929,12,69,37,200,168,REORDER
+20251231,5,40,Harrisburg,East,Decorative lights,Seasonal,4,12,5,180,17.0714,20,89,185,328,0,HOLD

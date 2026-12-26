@@ -1,0 +1,1276 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook original-version="18.1" source-build="2024.2.0 (20242.24.0611.0918)" source-platform="win" version="18.1" xmlns:user="http://www.tableausoftware.com/xml/user">
+  <preferences />
+  <datasources>
+    <datasource caption="Daily Sales" inline="true" name="federated.retailpulsesales" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="sales.csv" name="textscan.retailpulsesales">
+            <connection class="textscan" directory="Data" filename="sales.csv" password="" server="" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.retailpulsesales" name="sales.csv" table="[sales#csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            <column datatype="date" name="date" ordinal="0" />
+            <column datatype="string" name="month" ordinal="1" />
+            <column datatype="string" name="quarter" ordinal="2" />
+            <column datatype="string" name="store" ordinal="3" />
+            <column datatype="string" name="region" ordinal="4" />
+            <column datatype="string" name="sku" ordinal="5" />
+            <column datatype="string" name="category" ordinal="6" />
+            <column datatype="integer" name="requested_units" ordinal="7" />
+            <column datatype="integer" name="sold_units" ordinal="8" />
+            <column datatype="integer" name="lost_units" ordinal="9" />
+            <column datatype="integer" name="stockout_day" ordinal="10" />
+            <column datatype="real" name="revenue" ordinal="11" />
+            <column datatype="real" name="gross_profit" ordinal="12" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[date]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>date</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>month</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[month]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>month</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>quarter</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[quarter]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>quarter</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>store</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[store]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>store</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>sku</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sku]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>sku</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[category]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>category</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>requested_units</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[requested_units]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>requested_units</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>sold_units</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[sold_units]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>sold_units</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>lost_units</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[lost_units]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>lost_units</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>stockout_day</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[stockout_day]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>stockout_day</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>revenue</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[revenue]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>revenue</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>gross_profit</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[gross_profit]</local-name>
+            <parent-name>[sales.csv]</parent-name>
+            <remote-alias>gross_profit</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column caption="Date" datatype="date" name="[date]" role="dimension" type="ordinal" />
+      <column caption="Month" datatype="string" name="[month]" role="dimension" type="nominal" />
+      <column caption="Quarter" datatype="string" name="[quarter]" role="dimension" type="nominal" />
+      <column caption="Store" datatype="string" name="[store]" role="dimension" type="nominal" />
+      <column caption="Region" datatype="string" name="[region]" role="dimension" type="nominal" />
+      <column caption="Sku" datatype="string" name="[sku]" role="dimension" type="nominal" />
+      <column caption="Category" datatype="string" name="[category]" role="dimension" type="nominal" />
+      <column caption="Requested Units" datatype="integer" name="[requested_units]" role="measure" type="quantitative" />
+      <column caption="Sold Units" datatype="integer" name="[sold_units]" role="measure" type="quantitative" />
+      <column caption="Lost Units" datatype="integer" name="[lost_units]" role="measure" type="quantitative" />
+      <column caption="Stockout Day" datatype="integer" name="[stockout_day]" role="measure" type="quantitative" />
+      <column caption="Revenue" datatype="real" name="[revenue]" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00" />
+      <column caption="Gross Profit" datatype="real" name="[gross_profit]" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00" />
+      <column caption="Fill Rate" datatype="real" name="[fill_rate]" role="measure" type="quantitative" default-format="p0.0%">
+        <calculation class="tableau" formula="SUM([sold_units]) / SUM([requested_units])" />
+      </column>
+      <column caption="Gross Margin" datatype="real" name="[gross_margin]" role="measure" type="quantitative" default-format="p0.0%">
+        <calculation class="tableau" formula="SUM([gross_profit]) / SUM([revenue])" />
+      </column>
+      <column caption="Stockout Day Rate" datatype="real" name="[stockout_rate]" role="measure" type="quantitative" default-format="p0.0%">
+        <calculation class="tableau" formula="SUM([stockout_day]) / COUNT([stockout_day])" />
+      </column>
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+    </datasource>
+    <datasource caption="Inventory Snapshot" inline="true" name="federated.retailpulseinventory" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="inventory.csv" name="textscan.retailpulseinventory">
+            <connection class="textscan" directory="Data" filename="inventory.csv" password="" server="" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.retailpulseinventory" name="inventory.csv" table="[inventory#csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            <column datatype="integer" name="date_key" ordinal="0" />
+            <column datatype="integer" name="store_id" ordinal="1" />
+            <column datatype="integer" name="sku_id" ordinal="2" />
+            <column datatype="string" name="store" ordinal="3" />
+            <column datatype="string" name="region" ordinal="4" />
+            <column datatype="string" name="sku" ordinal="5" />
+            <column datatype="string" name="category" ordinal="6" />
+            <column datatype="integer" name="lead_days" ordinal="7" />
+            <column datatype="integer" name="moq" ordinal="8" />
+            <column datatype="integer" name="closing_units" ordinal="9" />
+            <column datatype="integer" name="on_order_units" ordinal="10" />
+            <column datatype="real" name="avg_daily_demand" ordinal="11" />
+            <column datatype="integer" name="safety_stock" ordinal="12" />
+            <column datatype="integer" name="reorder_point" ordinal="13" />
+            <column datatype="integer" name="inventory_position" ordinal="14" />
+            <column datatype="integer" name="target_units" ordinal="15" />
+            <column datatype="integer" name="recommended_order" ordinal="16" />
+            <column datatype="string" name="action" ordinal="17" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>date_key</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[date_key]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>date_key</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>store_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[store_id]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>store_id</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>sku_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[sku_id]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>sku_id</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>store</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[store]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>store</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>sku</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sku]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>sku</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[category]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>category</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>lead_days</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[lead_days]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>lead_days</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>moq</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[moq]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>moq</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>closing_units</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[closing_units]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>closing_units</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>on_order_units</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[on_order_units]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>on_order_units</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>avg_daily_demand</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[avg_daily_demand]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>avg_daily_demand</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>safety_stock</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[safety_stock]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>safety_stock</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>reorder_point</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[reorder_point]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>reorder_point</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>inventory_position</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[inventory_position]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>inventory_position</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>target_units</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[target_units]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>target_units</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>recommended_order</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[recommended_order]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>recommended_order</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>action</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[action]</local-name>
+            <parent-name>[inventory.csv]</parent-name>
+            <remote-alias>action</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column caption="Date Key" datatype="integer" name="[date_key]" role="dimension" type="nominal" />
+      <column caption="Store Id" datatype="integer" name="[store_id]" role="dimension" type="nominal" />
+      <column caption="Sku Id" datatype="integer" name="[sku_id]" role="dimension" type="nominal" />
+      <column caption="Store" datatype="string" name="[store]" role="dimension" type="nominal" />
+      <column caption="Region" datatype="string" name="[region]" role="dimension" type="nominal" />
+      <column caption="Sku" datatype="string" name="[sku]" role="dimension" type="nominal" />
+      <column caption="Category" datatype="string" name="[category]" role="dimension" type="nominal" />
+      <column caption="Lead Days" datatype="integer" name="[lead_days]" role="measure" type="quantitative" />
+      <column caption="Moq" datatype="integer" name="[moq]" role="measure" type="quantitative" />
+      <column caption="Closing Units" datatype="integer" name="[closing_units]" role="measure" type="quantitative" />
+      <column caption="On Order Units" datatype="integer" name="[on_order_units]" role="measure" type="quantitative" />
+      <column caption="Avg Daily Demand" datatype="real" name="[avg_daily_demand]" role="measure" type="quantitative" />
+      <column caption="Safety Stock" datatype="integer" name="[safety_stock]" role="measure" type="quantitative" />
+      <column caption="Reorder Point" datatype="integer" name="[reorder_point]" role="measure" type="quantitative" />
+      <column caption="Inventory Position" datatype="integer" name="[inventory_position]" role="measure" type="quantitative" />
+      <column caption="Target Units" datatype="integer" name="[target_units]" role="measure" type="quantitative" />
+      <column caption="Recommended Order" datatype="integer" name="[recommended_order]" role="measure" type="quantitative" />
+      <column caption="Action" datatype="string" name="[action]" role="dimension" type="nominal" />
+      <column caption="Reorder Pairs" datatype="integer" name="[reorder_flag]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF [action] = &quot;REORDER&quot; THEN 1 ELSE 0 END" />
+      </column>
+      <column caption="Overstock Pairs" datatype="integer" name="[overstock_flag]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF [action] = &quot;REVIEW OVERSTOCK&quot; THEN 1 ELSE 0 END" />
+      </column>
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <column caption="SKU Store Pair Count" datatype="integer" name="[pair_count]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="1" />
+      </column>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="Revenue">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Revenue</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Daily Sales" name="federated.retailpulsesales" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulsesales">
+            <column caption="Revenue" datatype="real" name="[revenue]" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00" />
+            <column-instance column="[revenue]" derivation="Sum" name="[sum:revenue:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <text column="[federated.retailpulsesales].[sum:revenue:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{44163144-4980-5B10-B2D9-5D6234A5E40A}" />
+    </worksheet>
+    <worksheet name="Gross Profit">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Gross Profit</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Daily Sales" name="federated.retailpulsesales" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulsesales">
+            <column caption="Gross Profit" datatype="real" name="[gross_profit]" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00" />
+            <column-instance column="[gross_profit]" derivation="Sum" name="[sum:gross_profit:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <text column="[federated.retailpulsesales].[sum:gross_profit:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{95886D06-9916-5E01-8F5E-958D5CB02890}" />
+    </worksheet>
+    <worksheet name="Fill Rate">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Fill Rate</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Daily Sales" name="federated.retailpulsesales" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulsesales">
+            <column caption="Fill Rate" datatype="real" name="[fill_rate]" role="measure" type="quantitative" default-format="p0.0%">
+              <calculation class="tableau" formula="SUM([sold_units]) / SUM([requested_units])" />
+            </column>
+            <column-instance column="[fill_rate]" derivation="User" name="[usr:fill_rate:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <text column="[federated.retailpulsesales].[usr:fill_rate:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{9A85BC3D-1DEB-59A0-AB8A-191B9C78139B}" />
+    </worksheet>
+    <worksheet name="Gross Margin">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Gross Margin</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Daily Sales" name="federated.retailpulsesales" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulsesales">
+            <column caption="Gross Margin" datatype="real" name="[gross_margin]" role="measure" type="quantitative" default-format="p0.0%">
+              <calculation class="tableau" formula="SUM([gross_profit]) / SUM([revenue])" />
+            </column>
+            <column-instance column="[gross_margin]" derivation="User" name="[usr:gross_margin:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <text column="[federated.retailpulsesales].[usr:gross_margin:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{B3B68958-C26D-5229-84FE-E664721EEB29}" />
+    </worksheet>
+    <worksheet name="Monthly Revenue">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Monthly Revenue</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Daily Sales" name="federated.retailpulsesales" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulsesales">
+            <column caption="Revenue" datatype="real" name="[revenue]" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00" />
+            <column-instance column="[revenue]" derivation="Sum" name="[sum:revenue:qk]" pivot="key" type="quantitative" />
+            <column caption="Month" datatype="string" name="[month]" role="dimension" type="nominal" />
+            <column-instance column="[month]" derivation="None" name="[none:month:nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.retailpulsesales].[sum:revenue:qk]</rows>
+        <cols>[federated.retailpulsesales].[none:month:nk]</cols>
+      </table>
+      <simple-id uuid="{424F04AA-10B6-5680-8A8F-935CEEAF52E4}" />
+    </worksheet>
+    <worksheet name="Revenue by Category">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Revenue by Category</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Daily Sales" name="federated.retailpulsesales" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulsesales">
+            <column caption="Category" datatype="string" name="[category]" role="dimension" type="nominal" />
+            <column-instance column="[category]" derivation="None" name="[none:category:nk]" pivot="key" type="nominal" />
+            <column caption="Revenue" datatype="real" name="[revenue]" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00" />
+            <column-instance column="[revenue]" derivation="Sum" name="[sum:revenue:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <color column="[federated.retailpulsesales].[none:category:nk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.retailpulsesales].[none:category:nk]</rows>
+        <cols>[federated.retailpulsesales].[sum:revenue:qk]</cols>
+      </table>
+      <simple-id uuid="{E4288F02-F620-5318-B084-117E5112F92F}" />
+    </worksheet>
+    <worksheet name="Monthly Service Level">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Monthly Service Level</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Daily Sales" name="federated.retailpulsesales" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulsesales">
+            <column caption="Fill Rate" datatype="real" name="[fill_rate]" role="measure" type="quantitative" default-format="p0.0%">
+              <calculation class="tableau" formula="SUM([sold_units]) / SUM([requested_units])" />
+            </column>
+            <column-instance column="[fill_rate]" derivation="User" name="[usr:fill_rate:qk]" pivot="key" type="quantitative" />
+            <column caption="Month" datatype="string" name="[month]" role="dimension" type="nominal" />
+            <column-instance column="[month]" derivation="None" name="[none:month:nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.retailpulsesales].[usr:fill_rate:qk]</rows>
+        <cols>[federated.retailpulsesales].[none:month:nk]</cols>
+      </table>
+      <simple-id uuid="{85235C7A-285A-5B91-BA05-8A6A6F832A43}" />
+    </worksheet>
+    <worksheet name="Lost Units by Store">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Lost Units by Store</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Daily Sales" name="federated.retailpulsesales" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulsesales">
+            <column caption="Store" datatype="string" name="[store]" role="dimension" type="nominal" />
+            <column-instance column="[store]" derivation="None" name="[none:store:nk]" pivot="key" type="nominal" />
+            <column caption="Lost Units" datatype="integer" name="[lost_units]" role="measure" type="quantitative" />
+            <column-instance column="[lost_units]" derivation="Sum" name="[sum:lost_units:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.retailpulsesales].[none:store:nk]</rows>
+        <cols>[federated.retailpulsesales].[sum:lost_units:qk]</cols>
+      </table>
+      <simple-id uuid="{1A90198B-B404-5E1F-B94C-165693E6FE6E}" />
+    </worksheet>
+    <worksheet name="Reorder Pairs">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Reorder Pairs</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Inventory Snapshot" name="federated.retailpulseinventory" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulseinventory">
+            <column caption="Reorder Pairs" datatype="integer" name="[reorder_flag]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="IF [action] = &quot;REORDER&quot; THEN 1 ELSE 0 END" />
+            </column>
+            <column-instance column="[reorder_flag]" derivation="Sum" name="[sum:reorder_flag:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <text column="[federated.retailpulseinventory].[sum:reorder_flag:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{81A07FFF-3722-5819-9CDD-047829D4B5DF}" />
+    </worksheet>
+    <worksheet name="Overstock Pairs">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Overstock Pairs</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Inventory Snapshot" name="federated.retailpulseinventory" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulseinventory">
+            <column caption="Overstock Pairs" datatype="integer" name="[overstock_flag]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="IF [action] = &quot;REVIEW OVERSTOCK&quot; THEN 1 ELSE 0 END" />
+            </column>
+            <column-instance column="[overstock_flag]" derivation="Sum" name="[sum:overstock_flag:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <text column="[federated.retailpulseinventory].[sum:overstock_flag:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{1A60B1D3-8ABC-5158-B4FE-0D001C2BA9DD}" />
+    </worksheet>
+    <worksheet name="Recommended Units">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Recommended Units</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Inventory Snapshot" name="federated.retailpulseinventory" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulseinventory">
+            <column caption="Recommended Order" datatype="integer" name="[recommended_order]" role="measure" type="quantitative" />
+            <column-instance column="[recommended_order]" derivation="Sum" name="[sum:recommended_order:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <text column="[federated.retailpulseinventory].[sum:recommended_order:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{9308EA13-9278-5018-A3EE-7A8CDFC4B4EC}" />
+    </worksheet>
+    <worksheet name="Action Distribution">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Action Distribution</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Inventory Snapshot" name="federated.retailpulseinventory" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulseinventory">
+            <column caption="Action" datatype="string" name="[action]" role="dimension" type="nominal" />
+            <column-instance column="[action]" derivation="None" name="[none:action:nk]" pivot="key" type="nominal" />
+            <column caption="SKU Store Pair Count" datatype="integer" name="[pair_count]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="1" />
+            </column>
+            <column-instance column="[pair_count]" derivation="Sum" name="[sum:pair_count:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <color column="[federated.retailpulseinventory].[none:action:nk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.retailpulseinventory].[none:action:nk]</rows>
+        <cols>[federated.retailpulseinventory].[sum:pair_count:qk]</cols>
+      </table>
+      <simple-id uuid="{6DF2DD25-915B-5BC6-948C-0E7FD583E9B7}" />
+    </worksheet>
+    <worksheet name="Order Queue by Store">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Order Queue by Store</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Inventory Snapshot" name="federated.retailpulseinventory" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulseinventory">
+            <column caption="Store" datatype="string" name="[store]" role="dimension" type="nominal" />
+            <column-instance column="[store]" derivation="None" name="[none:store:nk]" pivot="key" type="nominal" />
+            <column caption="Sku" datatype="string" name="[sku]" role="dimension" type="nominal" />
+            <column-instance column="[sku]" derivation="None" name="[none:sku:nk]" pivot="key" type="nominal" />
+            <column caption="Recommended Order" datatype="integer" name="[recommended_order]" role="measure" type="quantitative" />
+            <column-instance column="[recommended_order]" derivation="Sum" name="[sum:recommended_order:qk]" pivot="key" type="quantitative" />
+            <column caption="Action" datatype="string" name="[action]" role="dimension" type="nominal" />
+            <column-instance column="[action]" derivation="None" name="[none:action:nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <color column="[federated.retailpulseinventory].[none:action:nk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.retailpulseinventory].[none:store:nk] / [federated.retailpulseinventory].[none:sku:nk])</rows>
+        <cols>[federated.retailpulseinventory].[sum:recommended_order:qk]</cols>
+      </table>
+      <simple-id uuid="{A62C29BF-3F60-5D0C-A75F-61A73EF7D11D}" />
+    </worksheet>
+    <worksheet name="Recommended Units by Category">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#203D51" fontsize="13">Recommended Units by Category</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Inventory Snapshot" name="federated.retailpulseinventory" />
+          </datasources>
+          <datasource-dependencies datasource="federated.retailpulseinventory">
+            <column caption="Category" datatype="string" name="[category]" role="dimension" type="nominal" />
+            <column-instance column="[category]" derivation="None" name="[none:category:nk]" pivot="key" type="nominal" />
+            <column caption="Recommended Order" datatype="integer" name="[recommended_order]" role="measure" type="quantitative" />
+            <column-instance column="[recommended_order]" derivation="Sum" name="[sum:recommended_order:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#167D8D" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.retailpulseinventory].[none:category:nk]</rows>
+        <cols>[federated.retailpulseinventory].[sum:recommended_order:qk]</cols>
+      </table>
+      <simple-id uuid="{D9B03277-A8BF-5D5D-9F54-8DBEFD1E754A}" />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name="RetailPulse | Executive Overview">
+      <style />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#172F45" fontsize="20">RetailPulse | Executive Overview</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <size maxheight="800" minheight="800" maxwidth="1280" minwidth="1280" sizing-mode="fixed" />
+      <datasources>
+        <datasource caption="Daily Sales" name="federated.retailpulsesales" />
+      </datasources>
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone id="2" name="Revenue" x="1000" y="1000" w="24000" h="16000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="3" name="Gross Profit" x="26000" y="1000" w="24000" h="16000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Fill Rate" x="51000" y="1000" w="24000" h="16000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Gross Margin" x="76000" y="1000" w="23000" h="16000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="Monthly Revenue" x="1000" y="19000" w="59000" h="40000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Revenue by Category" x="61000" y="19000" w="38000" h="40000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="8" name="Monthly Service Level" x="1000" y="61000" w="59000" h="38000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="9" name="Lost Units by Store" x="61000" y="61000" w="38000" h="38000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{5C3506D4-B9FF-5510-B3B2-1AE99376BA47}" />
+    </dashboard>
+    <dashboard name="RetailPulse | Inventory Action Queue">
+      <style />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#172F45" fontsize="20">RetailPulse | Inventory Action Queue</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <size maxheight="800" minheight="800" maxwidth="1280" minwidth="1280" sizing-mode="fixed" />
+      <datasources>
+        <datasource caption="Inventory Snapshot" name="federated.retailpulseinventory" />
+      </datasources>
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone id="2" name="Reorder Pairs" x="1000" y="1000" w="32000" h="16000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="3" name="Overstock Pairs" x="34000" y="1000" w="32000" h="16000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Recommended Units" x="67000" y="1000" w="32000" h="16000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Action Distribution" x="1000" y="19000" w="35000" h="35000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="Recommended Units by Category" x="1000" y="56000" w="35000" h="43000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Order Queue by Store" x="38000" y="19000" w="61000" h="80000">
+            <zone-style>
+              <format attr="border-color" value="#DCE6ED" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{AE502A9E-584A-5440-874C-7D27816DEA14}" />
+    </dashboard>
+  </dashboards>
+  <windows source-height="30">
+    <window class="worksheet" name="Revenue">
+      <simple-id uuid="{C1F501CF-5650-5842-8129-4B9793B438D0}" />
+    </window>
+    <window class="worksheet" name="Gross Profit">
+      <simple-id uuid="{FB263172-0839-566E-9B21-2C41B7F9F659}" />
+    </window>
+    <window class="worksheet" name="Fill Rate">
+      <simple-id uuid="{2A42CE59-2482-5FB5-A98F-1D39E81E58BC}" />
+    </window>
+    <window class="worksheet" name="Gross Margin">
+      <simple-id uuid="{B8054A41-D644-577F-9FED-F8931B5535B2}" />
+    </window>
+    <window class="worksheet" name="Monthly Revenue">
+      <simple-id uuid="{8001BD25-2AFB-5B1D-9D2D-37CF6851D135}" />
+    </window>
+    <window class="worksheet" name="Revenue by Category">
+      <simple-id uuid="{6039F0E0-55C8-52DF-9200-87EE1F9D5A40}" />
+    </window>
+    <window class="worksheet" name="Monthly Service Level">
+      <simple-id uuid="{1013B7D2-DF8D-5C80-8F2C-F2F076D962C7}" />
+    </window>
+    <window class="worksheet" name="Lost Units by Store">
+      <simple-id uuid="{63548952-9331-5053-9196-CCF66443D03D}" />
+    </window>
+    <window class="worksheet" name="Reorder Pairs">
+      <simple-id uuid="{7A0099EF-6689-5B2F-BF05-E87F5F439271}" />
+    </window>
+    <window class="worksheet" name="Overstock Pairs">
+      <simple-id uuid="{62882F72-789E-560D-80AE-714B2425648C}" />
+    </window>
+    <window class="worksheet" name="Recommended Units">
+      <simple-id uuid="{C7F14B17-B47F-54CF-9973-A057094D2A49}" />
+    </window>
+    <window class="worksheet" name="Action Distribution">
+      <simple-id uuid="{8438ACE0-7C33-5097-B0B4-7D4F196662EC}" />
+    </window>
+    <window class="worksheet" name="Order Queue by Store">
+      <simple-id uuid="{7016169E-6E38-5039-AEE3-C0DC71109454}" />
+    </window>
+    <window class="worksheet" name="Recommended Units by Category">
+      <simple-id uuid="{4C00C17D-A84E-52B8-97F8-211134DCEE76}" />
+    </window>
+    <window class="dashboard" name="RetailPulse | Executive Overview" maximized="true">
+      <simple-id uuid="{5DADEC8F-1F42-5CC1-95FC-9D07CA30C336}" />
+    </window>
+    <window class="dashboard" name="RetailPulse | Inventory Action Queue" maximized="true">
+      <simple-id uuid="{975E8EDF-9C8E-5642-879F-54A893DE1618}" />
+    </window>
+  </windows>
+</workbook>

@@ -1,0 +1,17 @@
+{
+  "records": 73000,
+  "revenue": 16114351.54,
+  "gross_profit": 6965964.38,
+  "sold_units": 537056,
+  "requested_units": 626186,
+  "lost_units": 89130,
+  "stockout_days": 11543,
+  "fill_rate": 0.8576621003982842,
+  "stockout_day_rate": 0.15812328767123288,
+  "gross_margin": 0.43228325773511084,
+  "snapshot_rows": 200,
+  "reorder_count": 68,
+  "hold_count": 127,
+  "overstock_count": 5,
+  "recommended_units": 10368
+}
